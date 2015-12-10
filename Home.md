@@ -1,4 +1,4 @@
-# Backend management modes
+# Backend management _modes_
 ## Backends are started by **lb**
 This mode is controlled by configuration properties: 
 1. min number of instances
