@@ -3,7 +3,8 @@
 ## Version 0.1
 
 1. backend addresses are provided via properties
-2. IPC protocol
+1. IPC protocol
+1. _Pass-through_ authentication
 
 ## Version 0.2
 
