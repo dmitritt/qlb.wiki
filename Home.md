@@ -2,4 +2,4 @@
 
 1. C++ 14
 1. GCC 5.3
-1. Boost 1.60
+1. Boost::Asio
