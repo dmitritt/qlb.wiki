@@ -7,11 +7,10 @@
 1. IPC protocol
 1. _pass-through_ authentication
 
-## Version 0.2
+## Future features
 
+1. health check
+1. admin port: reports
 1. availability timeout
 1. HTTP protocol
-
-## Vesion 0.3
-
 1. HTTPS protocol
