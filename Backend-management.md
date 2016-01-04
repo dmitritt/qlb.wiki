@@ -21,5 +21,5 @@ This mode is controlled by configuration properties:
 
 The list of backend addresses passed to **lb** via 
 
-1. configuration properties or 
+1. configuration properties _or_ 
 1. an admin command
