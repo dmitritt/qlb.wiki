@@ -12,5 +12,5 @@
 1. health check
 1. admin port: reports
 1. availability timeout
-1. HTTP protocol
+1. HTTP protocol ("Chunked" HTTP is not supported)
 1. HTTPS protocol
