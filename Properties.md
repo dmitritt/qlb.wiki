@@ -1,4 +1,6 @@
 * client.port=12345
+* client.backend.connections.min=1
+* client.backend.connections.max=1
 * threads=4
 * backend.pool=false
 * backend.pool.min=0
